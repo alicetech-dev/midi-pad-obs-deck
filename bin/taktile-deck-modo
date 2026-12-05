@@ -1,0 +1,5 @@
+#!/bin/sh
+# taktile-deck-modo [bateria|deck]  (sin argumento: alterna)
+F="$HOME/.config/taktile_deck/modo"
+M="$1"; [ -z "$M" ] && { [ "$(cat "$F" 2>/dev/null)" = deck ] && M=bateria || M=deck; }
+echo "$M" > "$F"; echo "Taktile deck: modo $M"

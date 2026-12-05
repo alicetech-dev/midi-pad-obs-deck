@@ -1,0 +1,13 @@
+[Unit]
+Description=Taktile Deck: pads del teclado MIDI -> batería + acciones de OBS
+After=fluidsynth.service
+
+[Service]
+# el puerto del teclado tiene que estar libre: nada conectado directo a él
+ExecStartPre=%h/.local/bin/liberar-taktile
+ExecStart=/usr/bin/python3 -u %h/midi-pad-obs-deck/taktile_deck.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

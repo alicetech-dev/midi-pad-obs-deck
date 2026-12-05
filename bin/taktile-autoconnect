@@ -1,0 +1,11 @@
+#!/bin/bash
+# Modo piano: Taktile Deck (VirMIDI x-0) -> FluidSynth. El teclado NO se conecta directo:
+# Taktile Deck es dueño del puerto y reenvía todo por VirMIDI.
+while true; do
+  V=$(aconnect -i | sed -nE "s/^client ([0-9]+): .Virtual Raw MIDI [0-9]+-0.*/\1/p" | head -1)
+  F=$(aconnect -o | sed -nE "s/^client ([0-9]+): .FLUID Synth.*/\1/p" | head -1)
+  if [ -n "$V" ] && [ -n "$F" ] && ! aconnect -l | grep -A3 "FLUID Synth" | grep -q "Connected From:.*$V:0"; then
+    aconnect "$V:0" "$F:0" && echo "conectado $V:0 -> $F:0"
+  fi
+  sleep 2
+done

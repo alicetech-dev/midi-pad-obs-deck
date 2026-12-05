@@ -1,0 +1,66 @@
+{
+  "entrada": "taktile",
+  "salida": "virmidi",
+  "canal_pads": 7,
+  "_modos": "bateria = suenan los pads como batería (+ acciones con tambien_en_bateria); deck = sin sonido, cada pad dispara su acción",
+  "pads": {
+    "36": {
+      "nombre": "bombo",
+      "accion": {
+        "tipo": "escena",
+        "escena": "Escena 1 - Juego"
+      }
+    },
+    "38": {
+      "nombre": "caja",
+      "accion": {
+        "tipo": "escena",
+        "escena": "Escena 2 - Pantalla"
+      }
+    },
+    "42": {
+      "nombre": "hihat cerrado",
+      "accion": {
+        "tipo": "escena",
+        "escena": "Escena 3 - Charla"
+      }
+    },
+    "46": {
+      "nombre": "hihat abierto",
+      "accion": {
+        "tipo": "escena",
+        "escena": "Escena 4 - Pausa"
+      }
+    },
+    "49": {
+      "nombre": "platillo",
+      "accion": {
+        "tipo": "animacion",
+        "archivo": "anim/corazones.html",
+        "segundos": 4
+      },
+      "tambien_en_bateria": true
+    },
+    "50": {
+      "nombre": "tom agudo",
+      "accion": {
+        "tipo": "sonido",
+        "archivo": "sfx/fanfarria.wav"
+      }
+    },
+    "48": {
+      "nombre": "tom medio",
+      "accion": {
+        "tipo": "sonido",
+        "archivo": "sfx/powerup.wav"
+      }
+    },
+    "43": {
+      "nombre": "tom grave",
+      "accion": {
+        "tipo": "sonido",
+        "archivo": "sfx/moneda.wav"
+      }
+    }
+  }
+}

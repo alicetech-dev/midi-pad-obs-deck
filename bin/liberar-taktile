@@ -1,0 +1,8 @@
+#!/bin/sh
+# Quita las conexiones directas desde el Taktile (si no, el kernel lo deja ocupado y Taktile Deck no lo puede abrir)
+T=$(aconnect -i | sed -n "s/^client \([0-9]*\): .taktile-25.*/\1/p" | head -1)
+[ -z "$T" ] && exit 0
+for d in $(aconnect -l | sed -n "/^client $T:/,/^client /p" | sed -n "s/.*Connecting To: //p" | tr ',' ' '); do
+  aconnect -d "$T:0" "${d%%\[*}" 2>/dev/null
+done
+exit 0
