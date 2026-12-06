@@ -1,3 +1,5 @@
+<img src=".github/brand/header.svg" width="100%" alt="MIDI Pad OBS Deck · a Blackrose Corporation product" />
+
 # MIDI Pad OBS Deck
 
 Turns the **drum pads of a MIDI keyboard** (built for the Korg Taktile) into a **Stream Deck for OBS**, without losing them
@@ -28,4 +30,11 @@ pip install websockets && python3 taktile_deck.py           # or install taktile
 FluidSynth. Code comments are in Spanish.
 
 ---
-Made by [alicetech-dev](https://github.com/alicetech-dev).
+<div align="center">
+
+<img src=".github/brand/logo.svg" width="380" alt="Blackrose Corporation" />
+
+**A Blackrose Corporation product** · founded and led by **Blackrose**, founder &amp; CEO · [github.com/alicetech-dev](https://github.com/alicetech-dev)<br>
+<sub>Un producto de Blackrose Corporation · fundada y dirigida por Blackrose, fundadora y CEO</sub>
+
+</div>
